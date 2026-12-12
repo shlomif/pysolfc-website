@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>PySolFC News</title>
+    <link>http://pysolfc.sourceforge.io</link>
+    <description>News and release updates about the open source solitaire app PySolFC</description>
+    <language>en</language>
+    <atom:link href="http://pysolfc.sourceforge.io/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PySolFC is now on Weblate</title>
+      <link>https://pysolfc.sourceforge.io/#weblate-live</link>
+      <description>&lt;p&gt;
+&lt;em&gt;7 December, 2026:&lt;/em&gt; PySolFC is now on Weblate to support new
+translations.  We currently support 8 languages in addition to English,
+and are looking for contributors to help maintain our existing translations,
+add support for new ones, and review and refine the current translations.
+Additionally, prior to the next release, we plan to run machine translation to
+fill in any remaining gaps in the localizations, to ensure they&#x27;re as complete as
+possible.  If you are interested in helping, join us on
+&lt;a href=&quot;https://hosted.weblate.org/projects/pysolfc/&quot;&gt;Weblate&lt;/a&gt;.
+&lt;/p&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="false">pysolfc-news-2026-12-07-weblate</guid>
+    </item>
+    <item>
+      <title>PySolFC 3.7.0</title>
+      <link>http://pysolfc.sourceforge.io#b049442fb2074180918567b5be98b3e4</link>
+      <description>&lt;p&gt;&lt;em&gt;2 November, 2026:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-3.7.0/"&gt;PySolFC v3.7.0&lt;/a&gt;. New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Ten new games and variants.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;New replay option to automatically replay a game you played in demo mode.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Bugfixes, enhancements, and cleanup.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Mon, 02 Nov 2026 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#b049442fb2074180918567b5be98b3e4</guid>
+    </item>
+    <item>
+      <title>PySolFC 3.6.1</title>
+      <link>http://pysolfc.sourceforge.io#2f9e4b6c19724bc3956f823d06cb55eb</link>
+      <description>&lt;p&gt;&lt;em&gt;19 July, 2026:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-3.6.1/"&gt;PySolFC v3.6.1&lt;/a&gt;. New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Improved Python 3.14 support.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Many bugfixes.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sun, 19 Jul 2026 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#2f9e4b6c19724bc3956f823d06cb55eb</guid>
+    </item>
+    <item>
+      <title>PySolFC 3.6.0</title>
+      <link>http://pysolfc.sourceforge.io#2cf4f52f14f34887982988c102a82b6e</link>
+      <description>&lt;p&gt;&lt;em&gt;13 June, 2026:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-3.6.0/"&gt;PySolFC v3.6.0&lt;/a&gt;. New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;20 new games.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Ability to add table tile backgrounds from your own images, through the app itself.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Bugfixes and enhancements.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 13 Jun 2026 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#2cf4f52f14f34887982988c102a82b6e</guid>
+    </item>
+    <item>
+      <title>PySolFC 3.4.1</title>
+      <link>http://pysolfc.sourceforge.io#5a9305ebe74c4a279776a26f1f0a994b</link>
+      <description>&lt;p&gt;&lt;em&gt;23 August, 2025:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-3.4.1/"&gt;PySolFC v3.4.1&lt;/a&gt;. New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Preview graphics enhancements.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Many bugfixes and cleanup/enhancements.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 23 Aug 2025 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#5a9305ebe74c4a279776a26f1f0a994b</guid>
+    </item>
+    <item>
+      <title>PySolFC 3.4.0</title>
+      <link>http://pysolfc.sourceforge.io#4f3bbef194730f036fa0917a7a6c5ca7</link>
+      <description>&lt;p&gt;&lt;em&gt;14 June, 2025:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-3.4.0/"&gt;PySolFC v3.4.0&lt;/a&gt;. Additionally, there is a new Cardsets release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC-Cardsets/PySolFC-Cardsets-3.1/"&gt;PySolFC-Cardsets v.3.1&lt;/a&gt;. New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;20+ new games and Mahjongg layouts.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Accessibility features including the ability to play by keyboard only, and support for some text to speech services.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Add auto-scaling support to the game and cardset previews.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Bugfixes, cleanup, enhancements, etc.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 14 Jun 2025 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#4f3bbef194730f036fa0917a7a6c5ca7</guid>
+    </item>
+    <item>
+      <title>PySolFC 3.2.0</title>
+      <link>http://pysolfc.sourceforge.io#b24ea2f639ae364bb4424650434efef1</link>
+      <description>&lt;p&gt;&lt;em&gt;11 January, 2025:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-3.2.0/"&gt;PySolFC v3.2.0&lt;/a&gt;. New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;New fullscreen mode, accessible by pressing F11.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Easy option to clear advanced search options.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Lots of bugfixes and enhancements.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 11 Jan 2025 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#b24ea2f639ae364bb4424650434efef1</guid>
+    </item>
+    <item>
+      <title>PySolFC 3.1.0</title>
+      <link>http://pysolfc.sourceforge.io#6b7cbefe4d58d42d2d25e4391aa94b5c</link>
+      <description>&lt;p&gt;&lt;em&gt;19 October, 2024:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-3.1.0/"&gt;PySolFC v3.1.0&lt;/a&gt;. New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Ten new games.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Cleanup of duplicate images to reduce package size.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Some extra cardset/table tile filter options.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Many enhancements, bugfixes, etc.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 19 Oct 2024 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#6b7cbefe4d58d42d2d25e4391aa94b5c</guid>
+    </item>
+    <item>
+      <title>PySolFC 3.0.0</title>
+      <link>http://pysolfc.sourceforge.io#4d8e562b9283a996965f63adbb538767</link>
+      <description>&lt;p&gt;&lt;em&gt;31 March, 2024:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-3.0.0/"&gt;PySolFC v3.0.0&lt;/a&gt; - the biggest release in over 15 years. Additionally, there is a new Cardsets release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC-Cardsets/PySolFC-Cardsets-3.0/"&gt;PySolFC-Cardsets v.3.0&lt;/a&gt;. New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;120 new games.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Support for several new types of games/decks, including tile puzzles, Ishido-type tile matching games, joker deck games, and more.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;New game and cardset categories.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Ability to change the style of virtually any of the graphics in PySol.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Some UI/Quality of Life improvements.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Bugfixes.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sun, 31 Mar 2024 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#4d8e562b9283a996965f63adbb538767</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.21.0</title>
+      <link>http://pysolfc.sourceforge.io#bb9ca2e3157754a65f64f25ae1f4abc5</link>
+      <description>&lt;p&gt;&lt;em&gt;10 July, 2023:&lt;/em&gt; There is a new beta release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.21.0/"&gt;PySolFC v2.21.0&lt;/a&gt;. New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Ten new games.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Compatibility with Pillow 10.0.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Several new display options.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Bugfixes and enhancements.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Mon, 10 Jul 2023 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#bb9ca2e3157754a65f64f25ae1f4abc5</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.20.1</title>
+      <link>http://pysolfc.sourceforge.io#81cac37b0131fa26c9b5b8d737f54af4</link>
+      <description>&lt;p&gt;&lt;em&gt;16 April, 2023:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.20.1/"&gt;PySolFC v2.20.1&lt;/a&gt;. New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;The release packages have been updated to use the latest version of Python, and all the dependent libraries.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;New alternate release packages for Windows and Mac that include the full cardsets library (these are larger and may take longer to download/install).&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Bugfixes and other enhancements.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sun, 16 Apr 2023 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#81cac37b0131fa26c9b5b8d737f54af4</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.20.0</title>
+      <link>http://pysolfc.sourceforge.io#3a8a197e8aa21ce16cea73fb80c46bc8</link>
+      <description>&lt;p&gt;&lt;em&gt;26 February, 2023:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.20.0/"&gt;PySolFC v2.20.0&lt;/a&gt;. Additionally, there is a new Cardsets release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC-Cardsets/PySolFC-Cardsets-2.2/"&gt;PySolFC-Cardsets v.2.2&lt;/a&gt;. New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Over 40 new games, bringing the total to 1,200!&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Memory games can now use any type of cardset, including new Matching type cardsets.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;New options in the Solitaire Wizard.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Additional documentation for a number of PySol's features.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Bugfixes and other enhancements.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sun, 26 Feb 2023 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#3a8a197e8aa21ce16cea73fb80c46bc8</guid>
+    </item>
+    <item>
+      <title>Flathub release</title>
+      <link>http://pysolfc.sourceforge.io#38eefb476d88683346843bcf4b859852</link>
+      <description>&lt;p&gt;&lt;em&gt;11 October, 2022:&lt;/em&gt; Linux users, PySolFC is now available &lt;a href="https://flathub.org/apps/details/io.sourceforge.pysolfc.PySolFC"&gt;on Flathub&lt;/a&gt;.&lt;/p&gt;</description>
+      <pubDate>Tue, 11 Oct 2022 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#38eefb476d88683346843bcf4b859852</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.18.0</title>
+      <link>http://pysolfc.sourceforge.io#03c43348944b66947448b8eb768b0adb</link>
+      <description>&lt;p&gt;&lt;em&gt;9 October, 2022:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.18.0/"&gt;PySolFC v2.18.0&lt;/a&gt;. New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Advanced search feature - the ability to search for games, cardsets, or table tiles based on many different criteria.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Complete documentation containing rules for all 1,100+ games.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Revamped status bar, displaying more info.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;The Find Card feature now supports all types of games.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Many new display and assist options.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Bugfixes, code cleanup, etc.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sun, 09 Oct 2022 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#03c43348944b66947448b8eb768b0adb</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.16.0</title>
+      <link>http://pysolfc.sourceforge.io#b246e3f578247411bbaa97e1e29e6bee</link>
+      <description>&lt;p&gt;&lt;em&gt;10 May, 2022:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.16.0/"&gt;PySolFC v2.16.0&lt;/a&gt;. Anyone upgrading from a version prior to 2.15.0 should read the notes for that version before upgrading. New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Enhancements to many images and graphical displays.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;More game rules in the documentation.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Bugfixes, cleanup, and other enhancements.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Tue, 10 May 2022 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#b246e3f578247411bbaa97e1e29e6bee</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.15.0</title>
+      <link>http://pysolfc.sourceforge.io#718f88725b615ef9ad42691612ec93ce</link>
+      <description>&lt;p&gt;&lt;em&gt;12 March, 2022:&lt;/em&gt; There is a new beta release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.15.0/"&gt;PySolFC v2.15.0&lt;/a&gt;. Additionally, there is a new Cardsets release - &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC-Cardsets/PySolFC-Cardsets-2.1/"&gt;PySolFC-Cardsets v.2.1&lt;/a&gt; (required to run 2.15). This is a pretty sizable release, so this beta version is being offered before a stable 2.16 in the next month or two. Any &lt;a href="https://github.com/shlomif/PySolFC/issues"&gt;feedback and bug reports&lt;/a&gt; are greatly appreciated. The full list of changes for this release is quite long, but here are the highlights:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;35 new games, plus enhancements and fixes to many existing games.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;New high resolution default display. This new display uses high resolution cardsets and scaling to make the games look impressive on larger monitors, but will still scale for smaller displays too.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Note that the new high-resolution options will not override your currently selected options for existing users. If you want to use the new settings, you can delete or rename your options.cfg file.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Also note that because of these changes, upgrading your version of PySolFC Cardsets is required even if you're using the minimal package. If you are using the Windows or Mac installer, this will be handled automatically, but you'll need to upgrade if you're setting it up manually.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;New feature to search for games, cardsets, and table tiles by name.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Many new display options.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Many missing game rules added to the documentation.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Bugfixes and cleanup.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;And more.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 12 Mar 2022 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#718f88725b615ef9ad42691612ec93ce</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.14.1</title>
+      <link>http://pysolfc.sourceforge.io#3cc1a5bd044c6d65759257cb785fba0c</link>
+      <description>&lt;p&gt;&lt;em&gt;10 December, 2021:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.14.1/"&gt;PySolFC v2.14.1&lt;/a&gt;. This release fixes a number of bugs, including one that causes crashes for some users when opening the select game/cardset/table tile window.&lt;/p&gt;</description>
+      <pubDate>Fri, 10 Dec 2021 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#3cc1a5bd044c6d65759257cb785fba0c</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.14.0</title>
+      <link>http://pysolfc.sourceforge.io#4362219e2e1206d88e6a3ac962f4e8c6</link>
+      <description>&lt;p&gt;&lt;em&gt;19 September, 2021:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.14.0/"&gt;PySolFC v2.14.0&lt;/a&gt;. New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;16 new games&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Support for Python 3.10 (Minimum requirement is still Python 2.7)&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;A new macOS package.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Enhancements to the tree select dialogs for selecting games, cardsets, and table tiles.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Further additions/improvements to the documentation.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Many bugfixes and cleanups.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sun, 19 Sep 2021 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#4362219e2e1206d88e6a3ac962f4e8c6</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.12.0</title>
+      <link>http://pysolfc.sourceforge.io#46aee39fc49bbc16f4049e19b8f63a04</link>
+      <description>&lt;p&gt;&lt;em&gt;11 July, 2021:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.12.0/"&gt;PySolFC v2.12.0&lt;/a&gt;. New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;40 new games!&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Support for using higher resolution cardsets. The high resolution "Neo" cardset has been added to the Windows Installer package and is available in &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC-Cardsets/PySolFC-Cardsets-2.1PRE/"&gt;a preview release of PySolFC-Cardsets 2.1&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Improved organization and categorization of the games list.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;New display options - added option to center the game layout in the window.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;New audio options - can now disable music without disabling sound effects.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Improved documentation - added rules to a large number of games that were missing them.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Bugfixes and cleanup.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sun, 11 Jul 2021 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#46aee39fc49bbc16f4049e19b8f63a04</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.10.0</title>
+      <link>http://pysolfc.sourceforge.io#04532d69f791f5a1a838aed3afb4977f</link>
+      <description>&lt;p&gt;&lt;em&gt;22 June, 2020:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.10.0/"&gt;PySolFC v2.10.0&lt;/a&gt;. New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Fix moving cards in the Scorpion Tail game.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;One can optionally load the Freecell Solver and the Black Hole Solver using their DLLs (for better speed).&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;a href="https://github.com/shlomif/pysolfc-website"&gt;Test Windows Version in the installer:&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;a href="https://github.com/shlomif/PySolFC/pull/162"&gt;Pause when showing statistics&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Some cleanups and refactoring.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Mon, 22 Jun 2020 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#04532d69f791f5a1a838aed3afb4977f</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.8.0</title>
+      <link>http://pysolfc.sourceforge.io#b2dcab590c312fd2094c764dca02c2c0</link>
+      <description>&lt;p&gt;&lt;em&gt;5 March, 2020:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.8.0/"&gt;PySolFC v2.8.0&lt;/a&gt;. New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;A &lt;a href="https://github.com/shlomif/PySolFC/issues/107"&gt;new logo&lt;/a&gt; thanks to @ghostofiht.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Fix for &lt;a href="https://github.com/shlomif/PySolFC/issues/110"&gt;Freezes&lt;/a&gt; (pygame upgrade)&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Fixed &lt;a href="https://github.com/shlomif/PySolFC/issues/111"&gt;Three Peaks scoring&lt;/a&gt;.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Compatibility with Pillow 6.x (&lt;a href="https://github.com/shlomif/PySolFC/issues/108" class="bare"&gt;ticket&lt;/a&gt;)&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Restore the "Save games geometry" feature (&lt;a href="https://github.com/shlomif/PySolFC/issues/84" class="bare"&gt;ticket&lt;/a&gt;)&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Added a NEWS.asciidoc file.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Better kivy/Android support&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Using ttk and configobj as shipped in the python dist (instead of forked versions)&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Requiring &lt;a href="https://pypi.org/project/attrs/"&gt;attrs&lt;/a&gt; and &lt;a href="https://pypi.org/project/pysol-cards/"&gt;pysol-cards&lt;/a&gt; from PyPI&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Added tests, bug fixes and refactorings.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Add the -g and --deal command line options.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Thu, 05 Mar 2020 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#b2dcab590c312fd2094c764dca02c2c0</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.6.2</title>
+      <link>http://pysolfc.sourceforge.io#675130bd51838fb7075ac66ada477ccf</link>
+      <description>&lt;details open="open"&gt;&lt;summary&gt;&lt;em&gt;4 March, 2019:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.6.2/"&gt;PySolFC v2.6.2&lt;/a&gt;.&lt;/summary&gt;&lt;p&gt;New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Fixes for the Windows and macOS packages.&lt;/li&gt;&lt;li&gt;Forbid illegal moves in Spider and some other variants.&lt;/li&gt;&lt;/ul&gt;&lt;/details&gt;</description>
+      <pubDate>Mon, 04 Mar 2019 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#675130bd51838fb7075ac66ada477ccf</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.6.0</title>
+      <link>http://pysolfc.sourceforge.io#110fa8f03698543a95a4b493fbeaa326</link>
+      <description>&lt;details open="open"&gt;&lt;summary&gt;&lt;em&gt;14 February, 2019:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.6.0/"&gt;PySolFC v2.6.0&lt;/a&gt;.&lt;/summary&gt;&lt;p&gt;New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Support for solving &lt;a href="https://en.wikipedia.org/wiki/Golf_(patience)"&gt;Golf&lt;/a&gt; using &lt;a href="https://github.com/shlomif/black-hole-solitaire"&gt;a solver&lt;/a&gt;&lt;/li&gt;&lt;li&gt;An untested macOS package (we need testers)&lt;/li&gt;&lt;li&gt;A &lt;a href="https://sourceforge.net/p/pysolfc/bugs/31/"&gt;bug&lt;/a&gt; fix&lt;/li&gt;&lt;li&gt;Ability to run the test suite without python 2.x and/or pygtk&lt;/li&gt;&lt;li&gt;Code cleanups.&lt;/li&gt;&lt;/ul&gt;&lt;/details&gt;</description>
+      <pubDate>Thu, 14 Feb 2019 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#110fa8f03698543a95a4b493fbeaa326</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.4.0</title>
+      <link>http://pysolfc.sourceforge.io#cf310713ea93511987973978ee6e1b20</link>
+      <description>&lt;details open="open"&gt;&lt;summary&gt;&lt;em&gt;23 June, 2018:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.4.0/"&gt;PySolFC v2.4.0&lt;/a&gt;.&lt;/summary&gt;&lt;p&gt;New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Windows installer now includes the revitalised PySol-music package. For more info, see &lt;a href="https://github.com/shlomif/PySolFC/issues/82"&gt;this bug&lt;/a&gt;.&lt;/li&gt;&lt;li&gt;Many improvements to the test suite and the board import functionality.&lt;/li&gt;&lt;li&gt;Some bug fixes.&lt;/li&gt;&lt;/ul&gt;&lt;/details&gt;</description>
+      <pubDate>Sat, 23 Jun 2018 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#cf310713ea93511987973978ee6e1b20</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.2.0</title>
+      <link>http://pysolfc.sourceforge.io#b6a6f366dc6660bb4877b60daf9ca592</link>
+      <description>&lt;details open="open"&gt;&lt;summary&gt;&lt;em&gt;16 April, 2018:&lt;/em&gt; There is a new stable release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.2.0/"&gt;PySolFC v2.2.0&lt;/a&gt;.&lt;/summary&gt;&lt;p&gt;New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Microsoft Windows binary installer now contains and supports the solver for Freecell and other games.&lt;/li&gt;&lt;li&gt;Many bug fixes.&lt;/li&gt;&lt;/ul&gt;&lt;/details&gt;</description>
+      <pubDate>Mon, 16 Apr 2018 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#b6a6f366dc6660bb4877b60daf9ca592</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.1.4</title>
+      <link>http://pysolfc.sourceforge.io#44ec86a52bcca5b08dfee08dced48111</link>
+      <description>&lt;details open="open"&gt;&lt;summary&gt;&lt;em&gt;31 March, 2018:&lt;/em&gt; There is a new beta release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.1/"&gt;PySolFC v2.1.4&lt;/a&gt;.&lt;/summary&gt;&lt;p&gt;New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We now provide a Microsoft Windows binary installer again, thanks to the great work of &lt;a href="https://github.com/Programator2"&gt;Roderik Ploszek&lt;/a&gt;. Note that the solvers (for FreeCell/etc.) are not installed as part of it yet, but they are available separately.&lt;/li&gt;&lt;li&gt;&lt;a href="https://github.com/shlomif/pysol-sound-server"&gt;pysol-sound-server&lt;/a&gt; was updated to support Python 3.x.&lt;/li&gt;&lt;li&gt;Fixes for the board export / solver input, and for redealing upon restart of the "ms*" deals.&lt;/li&gt;&lt;li&gt;Various cleanups.&lt;/li&gt;&lt;/ul&gt;&lt;/details&gt;</description>
+      <pubDate>Sat, 31 Mar 2018 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#44ec86a52bcca5b08dfee08dced48111</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.1.3</title>
+      <link>http://pysolfc.sourceforge.io#484c916642fa0320c502a9fa3ae9f77a</link>
+      <description>&lt;details open="open"&gt;&lt;summary&gt;&lt;em&gt;5 March, 2018:&lt;/em&gt; There is a new beta source release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.1/"&gt;PySolFC v2.1.3&lt;/a&gt;.&lt;/summary&gt;&lt;p&gt;New in this release:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Support for the &lt;a href="https://kivy.org/"&gt;kivy&lt;/a&gt; toolkit for running under Android-based devices (currently python 2.7-only)&lt;/li&gt;&lt;li&gt;Fixed the help system and removed the need for the sgmllib module.&lt;/li&gt;&lt;li&gt;Other fixes and cleanups.&lt;/li&gt;&lt;li&gt;Currently there is no Microsoft Windows binary package. Help or insights will be appreciated.&lt;/li&gt;&lt;/ul&gt;&lt;/details&gt;</description>
+      <pubDate>Mon, 05 Mar 2018 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#484c916642fa0320c502a9fa3ae9f77a</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.1.0</title>
+      <link>http://pysolfc.sourceforge.io#fcac75163ed23f8b7f926173fe40ae0b</link>
+      <description>&lt;details open="open"&gt;&lt;summary&gt;&lt;em&gt;19 November, 2017:&lt;/em&gt; There is a new beta source release &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.1/"&gt;PySolFC v2.1.0&lt;/a&gt;, the first one in almost 8 years.&lt;/summary&gt;New in this release:&lt;ul&gt;&lt;li&gt;The code is now compatible with both Python 2.7.x and Python 3.x&lt;/li&gt;&lt;li&gt;One can deal all &lt;a href="https://fc-solve.shlomifish.org/faq.html#what_are_ms_deals"&gt;MS FreeCell/FC-pro deals&lt;/a&gt; by specifying e.g: "ms100000" as the seed.&lt;/li&gt;&lt;li&gt;Support for Black Hole and All in a Row solver was added.&lt;/li&gt;&lt;li&gt;Test suite and CI were added to the repository.&lt;/li&gt;&lt;li&gt;The code now passes flake8 validation.&lt;/li&gt;&lt;li&gt;Some improvements to the solver dialog.&lt;/li&gt;&lt;/ul&gt;&lt;/details&gt;</description>
+      <pubDate>Sun, 19 Nov 2017 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#fcac75163ed23f8b7f926173fe40ae0b</guid>
+    </item>
+    <item>
+      <title>Development has resumed</title>
+      <link>http://pysolfc.sourceforge.io#39a1ce18cdad84daf07149d3e29aea68</link>
+      <description>&lt;p&gt;&lt;em&gt;15 November, 2017:&lt;/em&gt; Development of the Python sources has recently resumed using a &lt;a href="https://github.com/shlomif/PySolFC"&gt;a GitHub project&lt;/a&gt; and other resources and Shlomi Fish (@shlomif) has received an admin status on the SourceForge project and this site. A new source release which adds compatibility with Python version 3.x and some other improvements is expected soon.&lt;/p&gt;</description>
+      <pubDate>Wed, 15 Nov 2017 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#39a1ce18cdad84daf07149d3e29aea68</guid>
+    </item>
+    <item>
+      <title>PySolFC 2.0</title>
+      <link>http://pysolfc.sourceforge.io#1a120c1b2e5776301114f72d1b9c0922</link>
+      <description>&lt;details open="open"&gt;&lt;summary&gt;&lt;em&gt;04 December, 2009:&lt;/em&gt; &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.0/"&gt;PySolFC v.2.0&lt;/a&gt; (1061 games) and &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC-Cardsets/PySolFC-Cardsets-2.0/"&gt;PySolFC-Cardsets v.2.0&lt;/a&gt; (153 cardsets)&lt;/summary&gt;&lt;ul&gt;&lt;li&gt;The license was changed to the GPLv3 or newer.&lt;/li&gt;&lt;li&gt;13 new games.&lt;/li&gt;&lt;li&gt;Migration to new &lt;a href="https://code.google.com/archive/p/python-ttk/"&gt;python-ttk&lt;/a&gt; module.&lt;/li&gt;&lt;li&gt;Improved the look of the deck (required &lt;a href="http://effbot.org/downloads/#pil"&gt;python-imaging v.1.1.7&lt;/a&gt;).&lt;/li&gt;&lt;li&gt;Fixed Hanafuda games (&lt;a href="https://sourceforge.net/p/pysolfc/bugs/9/"&gt;ticket&lt;/a&gt;).&lt;/li&gt;&lt;li&gt;New config-file option: sound_sample_buffer_size (&lt;a href="https://sourceforge.net/p/pysolfc/bugs/10/"&gt;ticket&lt;/a&gt;).&lt;/li&gt;&lt;li&gt;Portable version for windows (&lt;a href="https://sourceforge.net/p/pysolfc/patches/3/"&gt;ticket&lt;/a&gt;).&lt;/li&gt;&lt;li&gt;Many other bugfixes.&lt;/li&gt;&lt;/ul&gt;&lt;/details&gt;</description>
+      <pubDate>Fri, 04 Dec 2009 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#1a120c1b2e5776301114f72d1b9c0922</guid>
+    </item>
+    <item>
+      <title>PySolFC 1.1</title>
+      <link>http://pysolfc.sourceforge.io#2a84064f95cb211e79204131e760a3a6</link>
+      <description>&lt;details open="open"&gt;&lt;summary&gt;&lt;em&gt;06 September, 2007:&lt;/em&gt; &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-1.1/"&gt;PySolFC v.1.1&lt;/a&gt; (1048 games)&lt;/summary&gt;&lt;ul&gt;&lt;li&gt;48 new games (one game was removed)&lt;/li&gt;&lt;li&gt;Solitaire Wizard&lt;/li&gt;&lt;li&gt;improved Mahjongg games&lt;/li&gt;&lt;li&gt;human readable config file (options.cfg)&lt;/li&gt;&lt;li&gt;stack becomes compact when a card goes off screen&lt;/li&gt;&lt;li&gt;Clearlooks theme for Tile widget set&lt;/li&gt;&lt;li&gt;a huge number of other improvements&lt;/li&gt;&lt;/ul&gt;&lt;/details&gt;</description>
+      <pubDate>Thu, 06 Sep 2007 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#2a84064f95cb211e79204131e760a3a6</guid>
+    </item>
+    <item>
+      <title>PySolFC Cardsets 1.1</title>
+      <link>http://pysolfc.sourceforge.io#3e151b980ee06e34ec907b18a418e977</link>
+      <description>&lt;p&gt;&lt;em&gt;30 August, 2007:&lt;/em&gt; &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC-Cardsets/PySolFC-Cardsets-1.1/"&gt;PySolFC-Cardsets v.1.1&lt;/a&gt; (152 cardsets)&lt;/p&gt;</description>
+      <pubDate>Thu, 30 Aug 2007 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#3e151b980ee06e34ec907b18a418e977</guid>
+    </item>
+    <item>
+      <title>PySolFC 1.0</title>
+      <link>http://pysolfc.sourceforge.io#8c8d65b6f10b756bb83309d644041d27</link>
+      <description>&lt;p&gt;&lt;em&gt;21 February, 2007:&lt;/em&gt; &lt;a href="https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-1.0/"&gt;PySolFC v.1.0&lt;/a&gt; (1001 games)&lt;/p&gt;</description>
+      <pubDate>Wed, 21 Feb 2007 16:00:00 EST</pubDate>
+      <guid isPermaLink="false">http://pysolfc.sourceforge.io#8c8d65b6f10b756bb83309d644041d27</guid>
+    </item>
+  </channel>
+</rss>

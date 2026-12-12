@@ -77,3 +77,4 @@
 /node_modules/
 /tslint.json
 Makefile
+/.build-deps/

@@ -47,7 +47,7 @@ REDUCED_IMGS = $(mga8_webp_dest) $(LOGO_DEST)
 
 genhtml: $(HTML_PIVOT) $(HTML_DOCS) $(REDUCED_IMGS)
 
-INPUTS = $(patsubst %,templates/%,all_games.html index.html screenshots.html _all_games_inc.jinja _header.jinja)
+INPUTS = $(wildcard templates/*.html templates/*.jinja)
 
 templates/_all_games_inc.jinja: $(PYSOL_GAMES_HTML_SOURCE)
 	cp -f $< $@
